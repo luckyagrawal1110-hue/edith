@@ -1,2 +1,12 @@
-# edith
-Edith AI - a Tony Stark-inspired coding assistant
+# EDITH AI
+
+A Tony Stark-inspired AI command center built with Next.js, TypeScript, and Tailwind CSS.
+
+## Development
+
+```bash
+npm install
+npm run dev
+```
+
+Open `http://localhost:3000`.
